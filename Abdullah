@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matti Abdullah - Official Roast Page</title>
+<style>
+  :root{
+    --ink:#fff5e6;
+    --bg:#1a0f0a;
+    --bg2:#241510;
+    --orange:#ff8c42;
+    --orange-light:#ffb677;
+    --line:rgba(255,140,66,0.35);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:radial-gradient(circle at 50% 0%, #2b1a10, var(--bg) 60%);
+    color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;
+    line-height:1.6;
+  }
+  .hero{
+    text-align:center;
+    padding:70px 20px 40px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.3em;
+    font-size:0.72rem;
+    color:var(--orange-light);
+    font-weight:bold;
+    margin-bottom:16px;
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  .hero h1{
+    font-size:clamp(2.2rem,9vw,4rem);
+    margin-bottom:6px;
+  }
+  .hero h1 span{
+    color:var(--orange);
+    font-style:italic;
+  }
+  .hero .alias{
+    font-family:Helvetica,Arial,sans-serif;
+    font-size:0.95rem;
+    color:#d9b89a;
+    letter-spacing:0.05em;
+  }
+  .divider{
+    width:70px;height:1px;
+    background:var(--orange);
+    margin:22px auto 0;
+  }
+
+  .badge-wrap{
+    text-align:center;
+    padding:40px 20px 10px;
+  }
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:9px 24px;
+    border:1px solid var(--orange);
+    border-radius:999px;
+    font-family:Helvetica,Arial,sans-serif;
+    letter-spacing:0.1em;
+    font-size:0.75rem;
+    text-transform:uppercase;
+    color:var(--orange-light);
+    background:rgba(255,140,66,0.08);
+  }
+
+  .stats{
+    max-width:680px;
+    margin:30px auto 0;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14
